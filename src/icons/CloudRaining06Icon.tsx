@@ -1,0 +1,33 @@
+import React, { forwardRef } from 'react';
+import { IconProps } from '../types';
+
+/**
+ * CloudRaining06Icon component
+ * 
+ * @param props - Icon props including size, color, strokeWidth, and other SVG attributes
+ * @param ref - Forward ref to the SVG element
+ */
+export const CloudRaining06Icon = forwardRef<SVGSVGElement, IconProps>(
+  ({ 
+    size = 24, 
+    color = "currentColor", 
+    strokeWidth = 2,
+    ...props 
+  }, ref) => {
+    return (
+      <svg
+        ref={ref}
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        {...props}
+      >
+         <path d="M13 21H6M19 18H10M7 18H5M18 21H16M7 15C4.23858 15 2 12.7614 2 10C2 7.23858 4.23858 5 7 5C7.03315 5 7.06622 5.00032 7.09922 5.00097C8.0094 3.2196 9.86227 2 12 2C14.5192 2 16.6429 3.69375 17.2943 6.00462C17.3625 6.00155 17.4311 6 17.5 6C19.9853 6 22 8.01472 22 10.5C22 12.9853 19.9853 15 17.5 15C13.7434 15 11.2352 15 7 15Z" stroke={color} strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round"/> 
+      </svg>
+    );
+  }
+);
+
+CloudRaining06Icon.displayName = 'CloudRaining06Icon';

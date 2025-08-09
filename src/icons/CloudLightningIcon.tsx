@@ -1,0 +1,33 @@
+import React, { forwardRef } from 'react';
+import { IconProps } from '../types';
+
+/**
+ * CloudLightningIcon component
+ * 
+ * @param props - Icon props including size, color, strokeWidth, and other SVG attributes
+ * @param ref - Forward ref to the SVG element
+ */
+export const CloudLightningIcon = forwardRef<SVGSVGElement, IconProps>(
+  ({ 
+    size = 24, 
+    color = "currentColor", 
+    strokeWidth = 2,
+    ...props 
+  }, ref) => {
+    return (
+      <svg
+        ref={ref}
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        {...props}
+      >
+         <path d="M19 15.7439C20.7478 15.1262 22 13.4593 22 11.5C22 9.15643 20.2085 7.23129 17.9203 7.01937C17.4522 4.17213 14.9798 2 12 2C9.02024 2 6.54781 4.17213 6.07974 7.01937C3.79151 7.23129 2 9.15643 2 11.5C2 13.4593 3.25221 15.1262 5 15.7439M13 10L9 16H15L11 22" stroke={color} strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round"/> 
+      </svg>
+    );
+  }
+);
+
+CloudLightningIcon.displayName = 'CloudLightningIcon';
